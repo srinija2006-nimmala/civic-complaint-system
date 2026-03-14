@@ -1,0 +1,89 @@
+[
+    {
+        "description": "Garbage is overflowing near the bus stop\n",
+        "category": "Sanitation",
+        "timestamp": "2026-03-14 09:35:24.715996",
+        "status": "Pending",
+        "image": null
+    },
+    {
+        "description": "garbage overspilling in my colony",
+        "category": "Sanitation",
+        "priority": "Low",
+        "timestamp": "2026-03-14 11:08:09.243259",
+        "status": "Pending",
+        "image": null
+    },
+    {
+        "description": "Huge pothole causing accidents near campus gate",
+        "category": "Road Damage",
+        "priority": "High",
+        "timestamp": "2026-03-14 11:26:02.489039",
+        "status": "Pending",
+        "image": null
+    },
+    {
+        "description": "Huge pothole causing accidents near campus gate",
+        "category": "Road Damage",
+        "priority": "High",
+        "timestamp": "2026-03-14 11:29:00.718525",
+        "status": "Pending",
+        "image": null
+    },
+    {
+        "description": "major accident cause by broken traffic signal at highway junction.",
+        "category": "Other",
+        "priority": "High",
+        "timestamp": "2026-03-14 11:54:33.121909",
+        "status": "Pending",
+        "image": null
+    },
+    {
+        "description": "street lights not working on the main road making it unsafe for pedestrians at night.",
+        "category": "Road Damage",
+        "priority": "Low",
+        "timestamp": "2026-03-14 11:56:13.093926",
+        "status": "Pending",
+        "image": null
+    },
+    {
+        "description": "Local official demanding bribe for approving building permit.",
+        "category": "Corruption",
+        "priority": "Low",
+        "timestamp": "2026-03-14 12:01:08.179741",
+        "status": "Pending",
+        "image": null
+    },
+    {
+        "description": "Water pipeline leakage near the residential area wasting large amounts of clean water.",
+        "category": "Water Supply",
+        "priority": "Medium",
+        "timestamp": "2026-03-14 12:01:30.444099",
+        "status": "Pending",
+        "image": null
+    },
+    {
+        "description": "Suspicious activity and theft incidents reported near the bus stop late at night.",
+        "category": "Other",
+        "priority": "Low",
+        "timestamp": "2026-03-14 12:02:59.046886",
+        "status": "Pending",
+        "image": null
+    },
+    {
+        "description": "suspicious activity and theft incidents reported near the bus stop late at night",
+        "category": "Public Safety",
+        "priority": "Low",
+        "timestamp": "2026-03-14 12:11:46.175145",
+        "status": "Pending",
+        "image": null
+    },
+    {
+        "description": "garbage overflowing in my area",
+        "category": "Sanitation",
+        "priority": "Low",
+        "timestamp": "2026-03-14 12:15:47.779852",
+        "status": "Pending",
+        "image": null
+    }
+]
